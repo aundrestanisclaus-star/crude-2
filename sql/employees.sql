@@ -31,7 +31,8 @@ CREATE TABLE `employees` (
   `id` int(11) NOT NULL,
   `name` varchar(100) NOT NULL,
   `address` varchar(255) NOT NULL,
-  `salary` int(10) NOT NULL
+  `salary` int(10) NOT NULL,
+  PRIMARY KEY (`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
 
 --
@@ -50,8 +51,6 @@ INSERT INTO `employees` (`id`, `name`, `address`, `salary`) VALUES
 --
 -- Indexes for table `employees`
 --
-ALTER TABLE `employees`
-  ADD PRIMARY KEY (`id`);
 
 --
 -- AUTO_INCREMENT for dumped tables
